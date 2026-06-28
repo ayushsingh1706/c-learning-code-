@@ -7,5 +7,13 @@
         {
             Console.WriteLine(i);
         }
+    
+
+    // while loop chla ke dekhta hoon 
+    int i = 0;
+    while (i<10)
+    {
+        Console.WriteLine("ayush");
     }
+ }
 }
